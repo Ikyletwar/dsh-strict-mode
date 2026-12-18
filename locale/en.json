@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Strict Mode",
+    "description": "Replaces the system prompt with your own instruction and lets you edit it live.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Strict Mode",
+    "description": "Menimpa system prompt dengan instruksi Anda sendiri dan bisa diedit langsung.",
+    "detail": "docs/DETAIL.md"
+  }
+}
